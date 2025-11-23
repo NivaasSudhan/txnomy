@@ -1,0 +1,31 @@
+{
+  "name": "mixed_ambiguous",
+  "description": "Ambiguous transactions for HITL",
+  "transaction_count": 200,
+  "date_range": {
+    "start": "2023-01-04T12:21:00",
+    "end": "2025-12-12T22:03:21"
+  },
+  "category_distribution": {
+    "Shopping": 25,
+    "Income": 13,
+    "Food": 34,
+    "Utilities": 30,
+    "Financial": 16,
+    "Housing": 14,
+    "Transport": 23,
+    "Health": 10,
+    "Entertainment": 14,
+    "Personal Care": 8,
+    "Emerging": 10,
+    "Education": 3
+  },
+  "total_amount": 759073.76,
+  "avg_amount": 3795.3688,
+  "filters": {
+    "edge_cases": [
+      "ambiguous",
+      "multi_intent"
+    ]
+  }
+}

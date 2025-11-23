@@ -1,0 +1,23 @@
+{
+  "name": "travel_week",
+  "description": "Travel and vacation spending",
+  "transaction_count": 350,
+  "date_range": {
+    "start": "2023-01-06T16:24:01",
+    "end": "2025-12-25T15:38:49"
+  },
+  "category_distribution": {
+    "Transport": 90,
+    "Food": 127,
+    "Shopping": 133
+  },
+  "total_amount": 255213.18,
+  "avg_amount": 729.1805142857141,
+  "filters": {
+    "categories": [
+      "Transport",
+      "Food",
+      "Shopping"
+    ]
+  }
+}

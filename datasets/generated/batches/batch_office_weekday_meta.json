@@ -1,0 +1,24 @@
+{
+  "name": "office_weekday",
+  "description": "Typical office weekday spending",
+  "transaction_count": 300,
+  "date_range": {
+    "start": "2023-01-02T06:20:10",
+    "end": "2025-12-30T19:54:15"
+  },
+  "category_distribution": {
+    "Food": 130,
+    "Utilities": 75,
+    "Transport": 95
+  },
+  "total_amount": 77750.38,
+  "avg_amount": 259.16793333333334,
+  "filters": {
+    "categories": [
+      "Food",
+      "Transport",
+      "Utilities"
+    ],
+    "weekday": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "student_budget",
+  "description": "Student budget transactions",
+  "transaction_count": 200,
+  "date_range": {
+    "start": "2023-01-07T13:36:47",
+    "end": "2025-12-28T13:52:52"
+  },
+  "category_distribution": {
+    "Food": 108,
+    "Transport": 76,
+    "Education": 16
+  },
+  "total_amount": 73945.61,
+  "avg_amount": 369.72805,
+  "filters": {
+    "categories": [
+      "Food",
+      "Education",
+      "Transport"
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "rent": {
+    "category": "Housing>Rent",
+    "weight": 0.15,
+    "keywords": [
+      "rent",
+      "kiraya",
+      "rental",
+      "house rent",
+      "home rent",
+      "apartment rent",
+      "flat rent",
+      "room rent",
+      "pg rent",
+      "hostel rent",
+      "lease",
+      "landlord",
+      "society maintenance",
+      "maintenance charge"
+    ]
+  },
+  "emi": {
+    "category": "Financial>EMI",
+    "weight": 0.10,
+    "keywords": ["emi", "loan", "nbfc", "installment", "loan emi", "home loan", "car loan", "personal loan", "sip"]
+  },
+  "recharge": {
+    "category": "Utilities>Internet/DTH/Mobile",
+    "weight": 0.10,
+    "keywords": ["recharge", "topup", "top-up", "mobile recharge", "phone recharge", "prepaid"]
+  },
+  "broadband": {
+    "category": "Utilities>Internet/DTH/Mobile",
+    "weight": 0.10,
+    "keywords": ["broadband", "fiber", "wifi", "internet", "bharat fiber", "airtel fiber", "jio fiber", "bsnl broadband"]
+  },
+  "dth": {
+    "category": "Utilities>Internet/DTH/Mobile",
+    "weight": 0.10,
+    "keywords": ["dth", "tata sky", "dish tv", "airtel dth", "sun direct", "d2h", "videocon d2h"]
+  },
+  "mobile": {
+    "category": "Utilities>Internet/DTH/Mobile",
+    "weight": 0.10,
+    "keywords": ["jio", "airtel", "vodafone", "idea", "vi", "bsnl", "reliance jio", "airtel prepaid", "vi prepaid"]
+  },
+  "canteen": {
+    "category": "Food>Restaurant/Delivery",
+    "weight": 0.10,
+    "keywords": ["canteen", "mess", "tiffin", "office canteen", "college canteen", "tiffin center"]
+  },
+  "restaurant": {
+    "category": "Food>Restaurant/Delivery",
+    "weight": 0.10,
+    "keywords": ["swiggy", "zomato", "restaurant", "hotel", "dhaba", "cafe", "food court", "eatsure", "zepto", "blinkit"]
+  },
+  "metro": {
+    "category": "Transport>Public Transit",
+    "weight": 0.10,
+    "keywords": ["metro", "mrt", "subway", "namma metro", "delhi metro", "mumbai metro", "metro card", "metro ticket"]
+  },
+  "petrol": {
+    "category": "Transport>Fuel",
+    "weight": 0.10,
+    "keywords": ["petrol", "diesel", "petrol pump", "fuel", "bpcl", "ioc", "hp", "reliance petrol", "shell"]
+  },
+  "taxi": {
+    "category": "Transport>Taxi/Rideshare",
+    "weight": 0.10,
+    "keywords": ["uber", "ola", "taxi", "cab", "rapido", "in-drive", "meru", "makemytrip", "goibibo"]
+  },
+  "parking": {
+    "category": "Transport>Parking",
+    "weight": 0.10,
+    "keywords": ["parking", "parking fee", "parking charges", "valet parking", "paid parking"]
+  },
+  "grocery": {
+    "category": "Shopping>Grocery",
+    "weight": 0.10,
+    "keywords": ["dmart", "big bazaar", "reliance fresh", "grocery", "kirana", "more", "spencers", "easyday", "big basket", "grofers", "jiomart"]
+  },
+  "medicine": {
+    "category": "Healthcare>Pharmacy",
+    "weight": 0.15,
+    "keywords": [
+      "medicine",
+      "pharmacy",
+      "medical",
+      "medicals",
+      "chemist",
+      "drug store",
+      "apollo",
+      "medplus",
+      "netmeds",
+      "1mg",
+      "pharmeasy",
+      "practo",
+      "wellness"
+    ]
+  },
+  "hospital": {
+    "category": "Healthcare>Hospital",
+    "weight": 0.15,
+    "keywords": [
+      "hospital",
+      "clinic",
+      "doctor",
+      "diagnostics",
+      "lab",
+      "pathology",
+      "scan",
+      "ct",
+      "mri",
+      "xray",
+      "blood test",
+      "apollo hospitals",
+      "fortis",
+      "max",
+      "manipal",
+      "nursing home"
+    ]
+  },
+  "education": {
+    "category": "Education>Tuition/Fees",
+    "weight": 0.15,
+    "keywords": [
+      "school",
+      "college",
+      "tuition",
+      "fees",
+      "education",
+      "tuition fee",
+      "tuition fees",
+      "school fee",
+      "school fees",
+      "college fee",
+      "college fees",
+      "coaching",
+      "coaching class",
+      "academy",
+      "institute",
+      "exam fee",
+      "university",
+      "admission",
+      "semester",
+      "term"
+    ]
+  },
+  "entertainment": {
+    "category": "Entertainment>Movies/Events",
+    "weight": 0.10,
+    "keywords": ["movie", "cinema", "theater", "bookmyshow", "ticket", "pvr", "inox", "cinepolis", "movies", "show"]
+  },
+  "insurance": {
+    "category": "Financial>Insurance",
+    "weight": 0.10,
+    "keywords": ["insurance", "premium", "lic", "health insurance", "car insurance", "life insurance", "bike insurance"]
+  },
+  "investment": {
+    "category": "Financial>Investment",
+    "weight": 0.10,
+    "keywords": ["mutual fund", "sip", "investment", "stocks", "equity", "zerodha", "groww", "upstox", "angel one"]
+  },
+  "bills": {
+    "category": "Utilities>Bills",
+    "weight": 0.10,
+    "keywords": ["electricity", "bills", "bescom", "msedcl", "tneb", "water bill", "gas bill", "lpg", "cylinder"]
+  },
+  "shopping": {
+    "category": "Shopping>General",
+    "weight": 0.10,
+    "keywords": ["amazon", "flipkart", "myntra", "nykaa", "meesho", "snapdeal", "ajio", "tatacliq", "shoppers stop"]
+  },
+  "electronics": {
+    "category": "Shopping>Electronics",
+    "weight": 0.10,
+    "keywords": ["croma", "reliance digital", "vijay sales", "samsung", "apple", "lg", "sony", "electronics"]
+  },
+  "fashion": {
+    "category": "Shopping>Fashion",
+    "weight": 0.10,
+    "keywords": ["myntra", "zara", "h&m", "levis", "puma", "nike", "adidas", "clothing", "garments", "fashion"]
+  },
+  "food_delivery": {
+    "category": "Food>Restaurant/Delivery",
+    "weight": 0.10,
+    "keywords": ["swiggy", "zomato", "ubereats", "eatsure", "dunzo", "food delivery", "order food"]
+  },
+  "sweet_shop": {
+    "category": "Food>Restaurant/Delivery",
+    "weight": 0.10,
+    "keywords": ["sweet", "sweets", "mithai", "sweet shop", "halwai", "confectionery"]
+  },
+  "tea_coffee": {
+    "category": "Food>Restaurant/Delivery",
+    "weight": 0.10,
+    "keywords": ["tea", "coffee", "tea stall", "chai", "starbucks", "cafe coffee day", "ccd", "barista"]
+  },
+  "salon": {
+    "category": "Personal Care>Salon",
+    "weight": 0.15,
+    "keywords": [
+      "salon",
+      "saloon",
+      "barber",
+      "haircut",
+      "spa",
+      "beauty parlour",
+      "parlour",
+      "hair salon",
+      "unisex salon",
+      "grooming",
+      "facial",
+      "nykaa",
+      "purplle",
+      "lakme salon"
+    ]
+  },
+  "gym": {
+    "category": "Personal Care>Fitness",
+    "weight": 0.10,
+    "keywords": ["gym", "fitness", "cult fit", "golds gym", "fitness first", "yoga", "zumba"]
+  },
+  "travel": {
+    "category": "Travel",
+    "weight": 0.15,
+    "keywords": [
+      "hotel",
+      "resort",
+      "stay",
+      "booking.com",
+      "flight",
+      "airlines",
+      "airline",
+      "indigo",
+      "spicejet",
+      "vistara",
+      "goair",
+      "airindia",
+      "irctc",
+      "train ticket",
+      "railway",
+      "bus ticket",
+      "redbus",
+      "makemytrip",
+      "goibibo",
+      "oyo"
+    ]
+  }
+}
+

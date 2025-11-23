@@ -1,0 +1,62 @@
+Label Distribution: ❌ FAIL
+  ✓ Food                : 12809 (16.27%) | Target: 18.00%
+  ✓ Shopping            : 10690 (13.57%) | Target: 15.00%
+  ✗ Income              :  9706 (12.33%) | Target:  8.00%
+  ✓ Transport           :  8557 (10.87%) | Target: 12.00%
+  ✓ Financial           :  7123 ( 9.05%) | Target: 10.00%
+  ✓ Utilities           :  7118 ( 9.04%) | Target: 10.00%
+  ✓ Housing             :  5694 ( 7.23%) | Target:  8.00%
+  ✓ Health              :  4963 ( 6.30%) | Target:  7.00%
+  ✓ Entertainment       :  4262 ( 5.41%) | Target:  6.00%
+  ✓ Emerging            :  3568 ( 4.53%) | Target:  5.00%
+  ✓ Education           :  2132 ( 2.71%) | Target:  3.00%
+  ✓ Personal Care       :  2128 ( 2.70%) | Target:  3.00%
+
+============================================================
+Sample Transactions (Random 10):
+============================================================
+
+1. PhonePe payment of Rs 108.22 to Whitefield Tea . TXN 254927165300 (Base: Rs 91.71 + GST Rs 16.51)
+   Category: Food > Restaurant
+   Amount: Rs 108.22, Confidence: 0.55
+
+2. You sent Rs 26.33 to Rao's Bike Service. UPI ID 482825@oksbi
+   Category: Transport > Auto
+   Amount: Rs 26.33, Confidence: 0.50
+
+3. RS 69.07 SENT TO 807227@IBL. REF 745737824800
+   Category: Shopping > Home & Garden
+   Amount: Rs 69.07, Confidence: 0.50
+
+4. SBI: Debited Rs 22.54 UPI/673326@okicici Ref 821868000055
+   Category: Transport > Fuel
+   Amount: Rs 22.54, Confidence: 0.50
+
+5. Axis Bank: Debit of Rs 2265.94 to 749003@okhdfcbank. TXN 434441888495
+   Category: Financial > EMI
+   Amount: Rs 2265.94, Confidence: 0.50
+
+6. PhonePe payment of Rs 76.25 to KUMAR'S CANTEEN. TXN 351667584593
+   Category: Food > Bakery
+   Amount: Rs 76.25, Confidence: 0.55
+
+7. Rs 716.26 sent to 620150@gpay. Ref 273841456299
+   Category: Food > Restaurant
+   Amount: Rs 716.26, Confidence: 0.50
+
+8. Money sent to VASTRAPUR CENTER via UPI 652642@airtelpaymentsbank. UTR 559879814220. Rs 1932.80.
+   Category: Financial > Mutual Funds
+   Amount: Rs 1932.80, Confidence: 0.50
+
+9. Paid CHENNAI BIKE SERVICE Rs 2749. 81.  Google Pay Ref 819288614209
+   Category: Transport > Fuel
+   Amount: Rs 2749.81, Confidence: 0.50
+
+10. Rs 869.43 debited from HDFC a/c for Gupta's Store. Info:670195962144
+   Category: Emerging > NFT
+   Amount: Rs 869.43, Confidence: 0.20
+
+============================================================
+Baseline Classifier: ❌ FAIL
+  Macro F1: 0.6149 (target: 0.65)
+Metrics: {'macro_f1': 0.6149464156981975, 'test_size': 15750}

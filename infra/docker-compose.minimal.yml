@@ -1,0 +1,44 @@
+# TXNomy Docker Compose - Minimal Configuration
+# Only PostgreSQL and Redis (no API/UI containers)
+
+version: '3.8'
+
+services:
+  # PostgreSQL Database with pgvector
+  postgres:
+    image: pgvector/pgvector:pg15
+    container_name: txnomy-postgres
+    environment:
+      POSTGRES_DB: txnomy
+      POSTGRES_USER: txnomy
+      POSTGRES_PASSWORD: txnomy
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U txnomy"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: txnomy-redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  postgres_data:
+
+networks:
+  default:
+    name: txnomy-network
+

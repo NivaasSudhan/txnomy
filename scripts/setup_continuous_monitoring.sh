@@ -1,0 +1,36 @@
+#!/bin/bash
+# Setup script for continuous monitoring
+# Run this weekly/monthly to track improvements
+
+echo "=========================================="
+echo "TXNomy Continuous Monitoring Setup"
+echo "=========================================="
+echo ""
+echo "This script helps you set up continuous monitoring."
+echo ""
+echo "To run monitoring manually:"
+echo "  python scripts/monitor_ml_accuracy.py"
+echo ""
+echo "To track trends:"
+echo "  python scripts/track_improvements.py"
+echo ""
+echo "To evaluate on enhanced datasets:"
+echo "  python scripts/evaluate_staticmap_dataset.py"
+echo ""
+echo "=========================================="
+echo "Cron Job Setup (Optional)"
+echo "=========================================="
+echo ""
+echo "To set up weekly monitoring via cron:"
+echo "  1. Open crontab: crontab -e"
+echo "  2. Add line: 0 9 * * 1 cd /path/to/txnomy && python scripts/monitor_ml_accuracy.py"
+echo "     (Runs every Monday at 9 AM)"
+echo ""
+echo "To set up monthly trend analysis:"
+echo "  1. Open crontab: crontab -e"
+echo "  2. Add line: 0 10 1 * * cd /path/to/txnomy && python scripts/track_improvements.py"
+echo "     (Runs on 1st of every month at 10 AM)"
+echo ""
+echo "=========================================="
+
+

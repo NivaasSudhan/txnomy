@@ -1,0 +1,661 @@
+merchant_id,upi_id,merchant_name,category_l1,category_l2,merchant_type,txn_count
+M00001,180325@ybl,Swiggy,Food,Delivery,national_brand,187
+M00002,494990@paytm,Zomato,Food,Delivery,national_brand,151
+M00003,177350@airtelpaymentsbank,Airtel,Utilities,Mobile,national_brand,178
+M00004,184759@jio,Jio,Utilities,Mobile,national_brand,160
+M00005,762176@okicici,DMart,Shopping,Groceries,national_brand,186
+M00006,807457@axl,Amazon India,Shopping,Online Shopping,national_brand,159
+M00007,855772@phonepe,Flipkart,Shopping,Online Shopping,national_brand,153
+M00008,433717@okaxis,Netflix,Entertainment,Streaming,national_brand,124
+M00009,803409@paytm,Uber,Transport,Ride Share,national_brand,173
+M00010,840484@okhdfcbank,Ola,Transport,Ride Share,national_brand,162
+M00011,505413@ybl,Landlord,Housing,Rent,recurring_personal,12
+M00012,599125@okhdfcbank,Newspaper,Shopping,Subscriptions,recurring_personal,19
+M00013,872461@okicici,Maid,Personal Care,Services,recurring_personal,19
+M00014,668497@axl,Landlord,Housing,Rent,recurring_personal,11
+M00015,730469@ibl,Landlord,Housing,Rent,recurring_personal,13
+M00016,973627@ybl,Milk Vendor,Food,Groceries,recurring_personal,14
+M00017,710126@paytm,Landlord,Housing,Rent,recurring_personal,17
+M00018,275174@okhdfcbank,Maid,Personal Care,Services,recurring_personal,13
+M00019,548011@ibl,Gym,Health,Fitness,recurring_personal,10
+M00020,238860@axl,Landlord,Housing,Rent,recurring_personal,17
+M00021,930274@axl,Maid,Personal Care,Services,recurring_personal,17
+M00022,970757@okhdfcbank,Milk Vendor,Food,Groceries,recurring_personal,14
+M00023,914981@ibl,Milk Vendor,Food,Groceries,recurring_personal,13
+M00024,522599@ybl,Newspaper,Shopping,Subscriptions,recurring_personal,17
+M00025,516646@phonepe,Maid,Personal Care,Services,recurring_personal,11
+M00026,528133@okaxis,Newspaper,Shopping,Subscriptions,recurring_personal,13
+M00027,608049@okhdfcbank,Maid,Personal Care,Services,recurring_personal,16
+M00028,493436@paytm,Newspaper,Shopping,Subscriptions,recurring_personal,11
+M00029,666787@phonepe,Landlord,Housing,Rent,recurring_personal,17
+M00030,381129@oksbi,Landlord,Housing,Rent,recurring_personal,17
+M00031,491694@ibl,Newspaper,Shopping,Subscriptions,recurring_personal,19
+M00032,448730@ybl,Newspaper,Shopping,Subscriptions,recurring_personal,19
+M00033,315601@axl,Milk Vendor,Food,Groceries,recurring_personal,16
+M00034,225777@phonepe,Landlord,Housing,Rent,recurring_personal,19
+M00035,824408@axl,Landlord,Housing,Rent,recurring_personal,10
+M00036,808231@ibl,Newspaper,Shopping,Subscriptions,recurring_personal,17
+M00037,524409@ibl,Newspaper,Shopping,Subscriptions,recurring_personal,17
+M00038,802655@paytm,Maid,Personal Care,Services,recurring_personal,15
+M00039,555045@okhdfcbank,Landlord,Housing,Rent,recurring_personal,15
+M00040,225817@paytm,Newspaper,Shopping,Subscriptions,recurring_personal,12
+M00041,495651@paytm,Maid,Personal Care,Services,recurring_personal,16
+M00042,523986@okaxis,Milk Vendor,Food,Groceries,recurring_personal,19
+M00043,171277@oksbi,Milk Vendor,Food,Groceries,recurring_personal,17
+M00044,671245@oksbi,Maid,Personal Care,Services,recurring_personal,15
+M00045,181509@okhdfcbank,Newspaper,Shopping,Subscriptions,recurring_personal,15
+M00046,373554@paytm,Newspaper,Shopping,Subscriptions,recurring_personal,16
+M00047,412748@okicici,Gym,Health,Fitness,recurring_personal,14
+M00048,293125@okhdfcbank,Gym,Health,Fitness,recurring_personal,12
+M00049,993398@gpay,Maid,Personal Care,Services,recurring_personal,19
+M00050,310545@okaxis,Milk Vendor,Food,Groceries,recurring_personal,19
+M00051,870102@okhdfcbank,Gym,Health,Fitness,recurring_personal,12
+M00052,364234@ybl,Newspaper,Shopping,Subscriptions,recurring_personal,14
+M00053,213652@ybl,Maid,Personal Care,Services,recurring_personal,15
+M00054,805507@phonepe,Newspaper,Shopping,Subscriptions,recurring_personal,20
+M00055,468267@paytm,Newspaper,Shopping,Subscriptions,recurring_personal,14
+M00056,832617@ibl,Maid,Personal Care,Services,recurring_personal,13
+M00057,400861@okhdfcbank,Newspaper,Shopping,Subscriptions,recurring_personal,10
+M00058,181042@phonepe,Milk Vendor,Food,Groceries,recurring_personal,17
+M00059,727093@okicici,Milk Vendor,Food,Groceries,recurring_personal,14
+M00060,245144@okicici,Newspaper,Shopping,Subscriptions,recurring_personal,20
+M00061,944245@axl,Adyar Restaurant,Food,Restaurant,local_shop,6
+M00062,726687@phonepe,Anna Nagar Auto Driver,Transport,Auto,local_shop,9
+M00063,249592@oksbi,Rohini Vegetables,Food,Groceries,local_shop,8
+M00064,371360@axl,Marathahalli Restaurant,Food,Restaurant,local_shop,11
+M00065,646476@ybl,Whitefield Saloon,Personal Care,Salon,local_shop,8
+M00066,178884@okicici,Marathahalli Kirana,Food,Groceries,local_shop,8
+M00067,405049@paytm,Gachibowli Medicals,Health,Pharmacy,local_shop,14
+M00068,917721@ibl,Rohini Medicals,Health,Pharmacy,local_shop,9
+M00069,511675@okaxis,Velachery Saloon,Personal Care,Salon,local_shop,7
+M00070,972257@paytm,Indiranagar Electronics,Shopping,Electronics,local_shop,7
+M00071,335025@oksbi,Goregaon Electronics,Shopping,Electronics,local_shop,12
+M00072,504424@phonepe,Malad Kirana,Food,Groceries,local_shop,12
+M00073,171328@ybl,Hauz Khas Bakery,Food,Bakery,local_shop,5
+M00074,912341@okicici,Velachery Auto Driver,Transport,Auto,local_shop,6
+M00075,733628@okaxis,HSR Layout Electronics,Shopping,Electronics,local_shop,7
+M00076,375360@okhdfcbank,Gachibowli Electronics,Shopping,Electronics,local_shop,13
+M00077,592215@okicici,Dwarka Bakery,Food,Bakery,local_shop,6
+M00078,870951@ybl,Velachery Electronics,Shopping,Electronics,local_shop,5
+M00079,543485@gpay,Connaught Place Vegetables,Food,Groceries,local_shop,12
+M00080,488883@oksbi,HSR Layout Tea Stall,Food,Cafe,local_shop,8
+M00081,226201@ybl,Powai Auto Driver,Transport,Auto,local_shop,10
+M00082,684861@paytm,Anna Nagar Restaurant,Food,Restaurant,local_shop,11
+M00083,781738@paytm,TNagar Kirana,Food,Groceries,local_shop,9
+M00084,137452@okicici,Marathahalli Electronics,Shopping,Electronics,local_shop,6
+M00085,269402@okicici,Adyar Saloon,Personal Care,Salon,local_shop,8
+M00086,230071@ibl,Velachery Auto Driver,Transport,Auto,local_shop,11
+M00087,257666@axl,Andheri Medicals,Health,Pharmacy,local_shop,10
+M00088,253533@okaxis,Jubilee Hills Restaurant,Food,Restaurant,local_shop,7
+M00089,990714@oksbi,Banjara Hills Medicals,Health,Pharmacy,local_shop,10
+M00090,412182@gpay,Velachery Saloon,Personal Care,Salon,local_shop,11
+M00091,365277@okhdfcbank,Powai Kirana,Food,Groceries,local_shop,5
+M00092,962702@ybl,Connaught Place Kirana,Food,Groceries,local_shop,9
+M00093,520396@okhdfcbank,Adyar Vegetables,Food,Groceries,local_shop,12
+M00094,174456@ybl,Powai Vegetables,Food,Groceries,local_shop,7
+M00095,704010@ybl,Jubilee Hills Kirana,Food,Groceries,local_shop,9
+M00096,944042@ybl,Whitefield Restaurant,Food,Restaurant,local_shop,6
+M00097,588019@axl,Whitefield Petrol Pump,Transport,Fuel,local_shop,9
+M00098,340277@gpay,Goregaon Restaurant,Food,Restaurant,local_shop,14
+M00099,590503@okicici,Adyar Restaurant,Food,Restaurant,local_shop,10
+M00100,495019@gpay,Anna Nagar Vegetables,Food,Groceries,local_shop,7
+M00101,427310@phonepe,TNagar Restaurant,Food,Restaurant,local_shop,13
+M00102,906543@paytm,HSR Layout Restaurant,Food,Restaurant,local_shop,10
+M00103,371961@phonepe,Dwarka Medicals,Health,Pharmacy,local_shop,10
+M00104,197718@ybl,Hauz Khas Medicals,Health,Pharmacy,local_shop,11
+M00105,206986@phonepe,Koramangala Kirana,Food,Groceries,local_shop,7
+M00106,693479@okhdfcbank,HSR Layout Petrol Pump,Transport,Fuel,local_shop,12
+M00107,944884@axl,Andheri Restaurant,Food,Restaurant,local_shop,12
+M00108,196966@phonepe,Marathahalli Saloon,Personal Care,Salon,local_shop,11
+M00109,977638@gpay,Goregaon Bakery,Food,Bakery,local_shop,7
+M00110,133671@gpay,Whitefield Restaurant,Food,Restaurant,local_shop,6
+M00111,592122@ybl,HSR Layout Electronics,Shopping,Electronics,local_shop,8
+M00112,846809@paytm,Indiranagar Electronics,Shopping,Electronics,local_shop,9
+M00113,966889@phonepe,Bandra Restaurant,Food,Restaurant,local_shop,8
+M00114,957608@okhdfcbank,TNagar Saloon,Personal Care,Salon,local_shop,11
+M00115,659673@okicici,Koramangala Medicals,Health,Pharmacy,local_shop,10
+M00116,330368@phonepe,Indiranagar Medicals,Health,Pharmacy,local_shop,14
+M00117,262631@okaxis,Hauz Khas Auto Driver,Transport,Auto,local_shop,6
+M00118,140419@axl,Jubilee Hills Medicals,Health,Pharmacy,local_shop,7
+M00119,972435@okhdfcbank,Marathahalli Saloon,Personal Care,Salon,local_shop,14
+M00120,902508@ybl,Andheri Auto Driver,Transport,Auto,local_shop,5
+M00121,861077@ybl,Adyar Vegetables,Food,Groceries,local_shop,13
+M00122,904101@ybl,Koramangala Petrol Pump,Transport,Fuel,local_shop,6
+M00123,522590@axl,TNagar Vegetables,Food,Groceries,local_shop,8
+M00124,794810@ybl,Bandra Electronics,Shopping,Electronics,local_shop,8
+M00125,469197@okicici,Whitefield Electronics,Shopping,Electronics,local_shop,8
+M00126,185019@paytm,Gachibowli Kirana,Food,Groceries,local_shop,12
+M00127,441991@paytm,Rohini Restaurant,Food,Restaurant,local_shop,7
+M00128,943130@ibl,Powai Vegetables,Food,Groceries,local_shop,14
+M00129,128719@ibl,Koramangala Vegetables,Food,Groceries,local_shop,6
+M00130,848000@ibl,Saket Kirana,Food,Groceries,local_shop,13
+M00131,772064@oksbi,Velachery Vegetables,Food,Groceries,local_shop,6
+M00132,639443@oksbi,Andheri Auto Driver,Transport,Auto,local_shop,12
+M00133,140306@phonepe,Goregaon Restaurant,Food,Restaurant,local_shop,6
+M00134,379290@okaxis,Banjara Hills Bakery,Food,Bakery,local_shop,14
+M00135,388375@paytm,Connaught Place Saloon,Personal Care,Salon,local_shop,14
+M00136,550666@ibl,Hauz Khas Tea Stall,Food,Cafe,local_shop,9
+M00137,940934@paytm,HSR Layout Vegetables,Food,Groceries,local_shop,5
+M00138,306690@axl,Andheri Electronics,Shopping,Electronics,local_shop,7
+M00139,116165@oksbi,Marathahalli Auto Driver,Transport,Auto,local_shop,11
+M00140,209649@oksbi,Powai Kirana,Food,Groceries,local_shop,7
+M00141,934751@gpay,Bandra Auto Driver,Transport,Auto,local_shop,11
+M00142,623004@okaxis,Jubilee Hills Electronics,Shopping,Electronics,local_shop,9
+M00143,877882@axl,Madhapur Vegetables,Food,Groceries,local_shop,13
+M00144,743865@axl,Banjara Hills Tea Stall,Food,Cafe,local_shop,5
+M00145,843357@paytm,Banjara Hills Auto Driver,Transport,Auto,local_shop,6
+M00146,211378@paytm,Goregaon Bakery,Food,Bakery,local_shop,10
+M00147,172782@okicici,Adyar Kirana,Food,Groceries,local_shop,8
+M00148,370853@ibl,Malad Auto Driver,Transport,Auto,local_shop,6
+M00149,557534@oksbi,Jubilee Hills Restaurant,Food,Restaurant,local_shop,11
+M00150,960059@okaxis,Banjara Hills Restaurant,Food,Restaurant,local_shop,10
+M00151,964255@okaxis,TNagar Electronics,Shopping,Electronics,local_shop,14
+M00152,122373@phonepe,Whitefield Tea Stall,Food,Cafe,local_shop,10
+M00153,233387@ybl,Koramangala Auto Driver,Transport,Auto,local_shop,11
+M00154,195307@okaxis,Marathahalli Petrol Pump,Transport,Fuel,local_shop,12
+M00155,773942@axl,Hauz Khas Bakery,Food,Bakery,local_shop,9
+M00156,969607@ybl,Adyar Medicals,Health,Pharmacy,local_shop,6
+M00157,263321@okicici,Whitefield Kirana,Food,Groceries,local_shop,14
+M00158,823924@oksbi,Koramangala Electronics,Shopping,Electronics,local_shop,9
+M00159,670870@okicici,Adyar Vegetables,Food,Groceries,local_shop,12
+M00160,116053@ybl,Marathahalli Medicals,Health,Pharmacy,local_shop,11
+M00161,928793175@oksbi,Person 1,Entertainment,Movies,p2p,4
+M00162,925051317@oksbi,Person 2,Personal,Gifts,p2p,4
+M00163,946300779@okhdfcbank,Person 3,Food,Restaurant,p2p,2
+M00164,933424419@paytm,Person 4,Transport,Ride Share,p2p,3
+M00165,976514716@axl,Person 5,Entertainment,Movies,p2p,3
+M00166,993322383@ibl,Person 6,Travel,Vacation,p2p,4
+M00167,975335352@okicici,Person 7,Transport,Ride Share,p2p,3
+M00168,928985581@okicici,Person 8,Food,Restaurant,p2p,3
+M00169,911889428@phonepe,Person 9,Food,Restaurant,p2p,3
+M00170,992647223@okicici,Person 10,Personal,Gifts,p2p,3
+M00171,911372882@oksbi,Person 11,Transport,Ride Share,p2p,3
+M00172,996261486@okhdfcbank,Person 12,Travel,Vacation,p2p,4
+M00173,927407645@okicici,Person 13,Entertainment,Movies,p2p,3
+M00174,953101651@paytm,Person 14,Transport,Ride Share,p2p,2
+M00175,926869198@ybl,Person 15,Travel,Vacation,p2p,2
+M00176,999458128@okhdfcbank,Person 16,Travel,Vacation,p2p,4
+M00177,984085636@gpay,Person 17,Food,Restaurant,p2p,4
+M00178,995914344@okaxis,Person 18,Entertainment,Movies,p2p,2
+M00179,988163242@okhdfcbank,Person 19,Food,Restaurant,p2p,2
+M00180,947542100@okhdfcbank,Person 20,Personal,Gifts,p2p,3
+M00181,935786108@oksbi,Person 21,Travel,Vacation,p2p,2
+M00182,919230132@paytm,Person 22,Entertainment,Movies,p2p,4
+M00183,931872389@oksbi,Person 23,Entertainment,Movies,p2p,2
+M00184,992336186@axl,Person 24,Transport,Ride Share,p2p,2
+M00185,991526690@axl,Person 25,Travel,Vacation,p2p,4
+M00186,959855963@ybl,Person 26,Entertainment,Movies,p2p,2
+M00187,915586086@okaxis,Person 27,Personal,Gifts,p2p,2
+M00188,957741564@ibl,Person 28,Food,Restaurant,p2p,2
+M00189,945565792@ybl,Person 29,Entertainment,Movies,p2p,2
+M00190,954028411@ibl,Person 30,Personal,Gifts,p2p,2
+M00191,970903616@oksbi,Person 31,Travel,Vacation,p2p,2
+M00192,919482183@oksbi,Person 32,Transport,Ride Share,p2p,2
+M00193,983099408@ibl,Person 33,Travel,Vacation,p2p,2
+M00194,942925965@paytm,Person 34,Financial,Loan Payment,p2p,3
+M00195,951599554@ibl,Person 35,Travel,Vacation,p2p,4
+M00196,980310130@okaxis,Person 36,Food,Restaurant,p2p,3
+M00197,982821785@phonepe,Person 37,Personal,Gifts,p2p,2
+M00198,998442270@axl,Person 38,Personal,Gifts,p2p,3
+M00199,973601333@okhdfcbank,Person 39,Financial,Loan Payment,p2p,4
+M00200,979265123@phonepe,Person 40,Entertainment,Movies,p2p,4
+M00201,953651357@oksbi,Person 41,Personal,Gifts,p2p,2
+M00202,949308353@oksbi,Person 42,Financial,Loan Payment,p2p,2
+M00203,988911657@paytm,Person 43,Transport,Ride Share,p2p,2
+M00204,922806982@okaxis,Person 44,Transport,Ride Share,p2p,2
+M00205,964256625@okaxis,Person 45,Financial,Loan Payment,p2p,3
+M00206,994884086@phonepe,Person 46,Transport,Ride Share,p2p,3
+M00207,904925411@phonepe,Person 47,Entertainment,Movies,p2p,2
+M00208,937361413@okaxis,Person 48,Transport,Ride Share,p2p,4
+M00209,952375294@okicici,Person 49,Financial,Loan Payment,p2p,4
+M00210,910167190@phonepe,Person 50,Food,Restaurant,p2p,2
+M00211,983345854@phonepe,Person 51,Transport,Ride Share,p2p,2
+M00212,905196186@okicici,Person 52,Transport,Ride Share,p2p,3
+M00213,992484185@ibl,Person 53,Financial,Loan Payment,p2p,4
+M00214,909911314@phonepe,Person 54,Entertainment,Movies,p2p,4
+M00215,984357494@ybl,Person 55,Financial,Loan Payment,p2p,4
+M00216,990265313@okaxis,Person 56,Entertainment,Movies,p2p,2
+M00217,997957067@phonepe,Person 57,Food,Restaurant,p2p,2
+M00218,980202587@ibl,Person 58,Financial,Loan Payment,p2p,3
+M00219,977947753@oksbi,Person 59,Transport,Ride Share,p2p,3
+M00220,964248326@gpay,Person 60,Travel,Vacation,p2p,3
+M00221,977899634@okhdfcbank,Person 61,Travel,Vacation,p2p,4
+M00222,913455220@gpay,Person 62,Financial,Loan Payment,p2p,4
+M00223,953606803@okicici,Person 63,Transport,Ride Share,p2p,2
+M00224,951422286@paytm,Person 64,Transport,Ride Share,p2p,4
+M00225,985757213@axl,Person 65,Entertainment,Movies,p2p,4
+M00226,946279936@ibl,Person 66,Transport,Ride Share,p2p,4
+M00227,938508949@paytm,Person 67,Entertainment,Movies,p2p,4
+M00228,963956326@okaxis,Person 68,Food,Restaurant,p2p,2
+M00229,926646331@okhdfcbank,Person 69,Food,Restaurant,p2p,2
+M00230,913976840@ybl,Person 70,Food,Restaurant,p2p,3
+M00231,947787726@okhdfcbank,Person 71,Personal,Gifts,p2p,2
+M00232,941688936@ibl,Person 72,Travel,Vacation,p2p,3
+M00233,923256993@gpay,Person 73,Personal,Gifts,p2p,3
+M00234,936751180@ibl,Person 74,Travel,Vacation,p2p,3
+M00235,936639244@phonepe,Person 75,Food,Restaurant,p2p,4
+M00236,932749556@phonepe,Person 76,Travel,Vacation,p2p,3
+M00237,937946407@okicici,Person 77,Food,Restaurant,p2p,2
+M00238,968574333@ybl,Person 78,Transport,Ride Share,p2p,2
+M00239,929687647@phonepe,Person 79,Personal,Gifts,p2p,4
+M00240,994885791@okicici,Person 80,Food,Restaurant,p2p,4
+M00241,985419062@axl,Person 81,Transport,Ride Share,p2p,3
+M00242,977029016@ybl,Person 82,Travel,Vacation,p2p,2
+M00243,946049704@okhdfcbank,Person 83,Financial,Loan Payment,p2p,3
+M00244,996049300@gpay,Person 84,Personal,Gifts,p2p,4
+M00245,948925296@gpay,Person 85,Food,Restaurant,p2p,3
+M00246,920235649@axl,Person 86,Transport,Ride Share,p2p,4
+M00247,955303795@ibl,Person 87,Financial,Loan Payment,p2p,3
+M00248,976628351@gpay,Person 88,Entertainment,Movies,p2p,3
+M00249,907246707@axl,Person 89,Financial,Loan Payment,p2p,2
+M00250,917671896@axl,Person 90,Travel,Vacation,p2p,4
+M00251,903514717@okicici,Person 91,Travel,Vacation,p2p,2
+M00252,959744503@gpay,Person 92,Transport,Ride Share,p2p,4
+M00253,950330489@okaxis,Person 93,Travel,Vacation,p2p,4
+M00254,991894007@okaxis,Person 94,Food,Restaurant,p2p,2
+M00255,995251108@gpay,Person 95,Financial,Loan Payment,p2p,3
+M00256,963621914@okhdfcbank,Person 96,Transport,Ride Share,p2p,2
+M00257,962187187@gpay,Person 97,Entertainment,Movies,p2p,4
+M00258,958079112@okaxis,Person 98,Personal,Gifts,p2p,2
+M00259,952322744@okaxis,Person 99,Food,Restaurant,p2p,4
+M00260,972341650@oksbi,Person 100,Entertainment,Movies,p2p,2
+M00261,995993849@paytm,Person 101,Financial,Loan Payment,p2p,4
+M00262,916939552@okicici,Person 102,Food,Restaurant,p2p,4
+M00263,940671710@phonepe,Person 103,Food,Restaurant,p2p,3
+M00264,944518630@okicici,Person 104,Transport,Ride Share,p2p,4
+M00265,999665984@okhdfcbank,Person 105,Transport,Ride Share,p2p,4
+M00266,993137141@phonepe,Person 106,Personal,Gifts,p2p,4
+M00267,909010543@oksbi,Person 107,Travel,Vacation,p2p,2
+M00268,972185656@gpay,Person 108,Financial,Loan Payment,p2p,3
+M00269,905014617@ybl,Person 109,Travel,Vacation,p2p,2
+M00270,952054738@phonepe,Person 110,Food,Restaurant,p2p,3
+M00271,917129130@ibl,Person 111,Travel,Vacation,p2p,2
+M00272,956495060@ybl,Person 112,Transport,Ride Share,p2p,2
+M00273,957243050@phonepe,Person 113,Financial,Loan Payment,p2p,3
+M00274,946598514@ybl,Person 114,Travel,Vacation,p2p,4
+M00275,972774874@okaxis,Person 115,Entertainment,Movies,p2p,4
+M00276,979924470@phonepe,Person 116,Travel,Vacation,p2p,3
+M00277,949215321@axl,Person 117,Financial,Loan Payment,p2p,2
+M00278,959959343@okhdfcbank,Person 118,Financial,Loan Payment,p2p,2
+M00279,993123622@okhdfcbank,Person 119,Travel,Vacation,p2p,4
+M00280,911973358@phonepe,Person 120,Entertainment,Movies,p2p,4
+M00281,911710356@ybl,Person 121,Travel,Vacation,p2p,4
+M00282,908770901@oksbi,Person 122,Travel,Vacation,p2p,3
+M00283,965786327@phonepe,Person 123,Transport,Ride Share,p2p,4
+M00284,941860829@okicici,Person 124,Transport,Ride Share,p2p,4
+M00285,977432140@okicici,Person 125,Travel,Vacation,p2p,2
+M00286,967123140@axl,Person 126,Financial,Loan Payment,p2p,4
+M00287,933363775@phonepe,Person 127,Personal,Gifts,p2p,4
+M00288,989836653@ibl,Person 128,Financial,Loan Payment,p2p,4
+M00289,976253213@ybl,Person 129,Transport,Ride Share,p2p,3
+M00290,927053493@phonepe,Person 130,Personal,Gifts,p2p,4
+M00291,936419201@gpay,Person 131,Food,Restaurant,p2p,3
+M00292,931443997@ybl,Person 132,Food,Restaurant,p2p,2
+M00293,915761164@phonepe,Person 133,Entertainment,Movies,p2p,4
+M00294,914778337@okhdfcbank,Person 134,Entertainment,Movies,p2p,2
+M00295,993612745@oksbi,Person 135,Travel,Vacation,p2p,3
+M00296,943790403@phonepe,Person 136,Entertainment,Movies,p2p,4
+M00297,938331981@phonepe,Person 137,Entertainment,Movies,p2p,2
+M00298,972968570@paytm,Person 138,Entertainment,Movies,p2p,2
+M00299,955299305@ybl,Person 139,Travel,Vacation,p2p,4
+M00300,993613997@axl,Person 140,Transport,Ride Share,p2p,3
+M00301,978030148@oksbi,Person 141,Personal,Gifts,p2p,3
+M00302,947936955@paytm,Person 142,Food,Restaurant,p2p,2
+M00303,937635946@ybl,Person 143,Transport,Ride Share,p2p,3
+M00304,998663153@okhdfcbank,Person 144,Personal,Gifts,p2p,2
+M00305,971776022@ybl,Person 145,Food,Restaurant,p2p,4
+M00306,995119465@okicici,Person 146,Financial,Loan Payment,p2p,3
+M00307,911847857@okicici,Person 147,Food,Restaurant,p2p,2
+M00308,985053367@paytm,Person 148,Travel,Vacation,p2p,4
+M00309,963707387@okhdfcbank,Person 149,Financial,Loan Payment,p2p,2
+M00310,912192167@okaxis,Person 150,Travel,Vacation,p2p,3
+M00311,958825799@okicici,Person 151,Entertainment,Movies,p2p,2
+M00312,968609635@ibl,Person 152,Financial,Loan Payment,p2p,3
+M00313,901230268@paytm,Person 153,Transport,Ride Share,p2p,2
+M00314,945431795@okaxis,Person 154,Food,Restaurant,p2p,4
+M00315,982539950@ibl,Person 155,Personal,Gifts,p2p,3
+M00316,929535902@okaxis,Person 156,Personal,Gifts,p2p,4
+M00317,945854807@phonepe,Person 157,Financial,Loan Payment,p2p,2
+M00318,944231412@okhdfcbank,Person 158,Travel,Vacation,p2p,2
+M00319,930192738@ibl,Person 159,Personal,Gifts,p2p,3
+M00320,991844188@okhdfcbank,Person 160,Transport,Ride Share,p2p,4
+M00321,978129402@okaxis,Person 161,Personal,Gifts,p2p,3
+M00322,911058840@ibl,Person 162,Transport,Ride Share,p2p,3
+M00323,999703464@ibl,Person 163,Personal,Gifts,p2p,2
+M00324,987920001@oksbi,Person 164,Personal,Gifts,p2p,4
+M00325,928390843@phonepe,Person 165,Financial,Loan Payment,p2p,4
+M00326,983689657@oksbi,Person 166,Transport,Ride Share,p2p,2
+M00327,910641953@axl,Person 167,Personal,Gifts,p2p,3
+M00328,999910472@oksbi,Person 168,Transport,Ride Share,p2p,2
+M00329,966568472@phonepe,Person 169,Personal,Gifts,p2p,2
+M00330,965012500@paytm,Person 170,Travel,Vacation,p2p,3
+M00331,909044072@oksbi,Person 171,Travel,Vacation,p2p,4
+M00332,989703338@gpay,Person 172,Transport,Ride Share,p2p,4
+M00333,902899950@okicici,Person 173,Transport,Ride Share,p2p,2
+M00334,924082805@okicici,Person 174,Travel,Vacation,p2p,3
+M00335,914302187@axl,Person 175,Transport,Ride Share,p2p,4
+M00336,977676793@okaxis,Person 176,Transport,Ride Share,p2p,4
+M00337,919820422@axl,Person 177,Financial,Loan Payment,p2p,2
+M00338,991063821@gpay,Person 178,Travel,Vacation,p2p,2
+M00339,965626903@ibl,Person 179,Travel,Vacation,p2p,4
+M00340,903616270@oksbi,Person 180,Entertainment,Movies,p2p,2
+M00341,900542983@paytm,Person 181,Food,Restaurant,p2p,2
+M00342,905165791@gpay,Person 182,Entertainment,Movies,p2p,4
+M00343,960592517@gpay,Person 183,Food,Restaurant,p2p,4
+M00344,980148180@ibl,Person 184,Financial,Loan Payment,p2p,4
+M00345,923855281@phonepe,Person 185,Transport,Ride Share,p2p,2
+M00346,984940883@ybl,Person 186,Entertainment,Movies,p2p,2
+M00347,905723193@oksbi,Person 187,Travel,Vacation,p2p,4
+M00348,980096384@gpay,Person 188,Food,Restaurant,p2p,4
+M00349,992779542@oksbi,Person 189,Food,Restaurant,p2p,2
+M00350,977210839@oksbi,Person 190,Entertainment,Movies,p2p,4
+M00351,969812077@ibl,Person 191,Entertainment,Movies,p2p,4
+M00352,944655018@okaxis,Person 192,Transport,Ride Share,p2p,2
+M00353,945619435@ybl,Person 193,Financial,Loan Payment,p2p,2
+M00354,911372941@okhdfcbank,Person 194,Financial,Loan Payment,p2p,2
+M00355,969737397@okhdfcbank,Person 195,Personal,Gifts,p2p,3
+M00356,953983869@phonepe,Person 196,Transport,Ride Share,p2p,4
+M00357,954826776@axl,Person 197,Travel,Vacation,p2p,3
+M00358,908602447@gpay,Person 198,Food,Restaurant,p2p,4
+M00359,944878076@gpay,Person 199,Transport,Ride Share,p2p,2
+M00360,981332847@ybl,Person 200,Travel,Vacation,p2p,4
+M00361,905302593@okaxis,Person 201,Personal,Gifts,p2p,2
+M00362,901574944@phonepe,Person 202,Food,Restaurant,p2p,2
+M00363,909998037@okhdfcbank,Person 203,Transport,Ride Share,p2p,4
+M00364,952255312@ibl,Person 204,Entertainment,Movies,p2p,4
+M00365,974942406@gpay,Person 205,Entertainment,Movies,p2p,3
+M00366,950931334@axl,Person 206,Financial,Loan Payment,p2p,2
+M00367,907020123@phonepe,Person 207,Entertainment,Movies,p2p,3
+M00368,900437917@axl,Person 208,Transport,Ride Share,p2p,2
+M00369,921913573@oksbi,Person 209,Entertainment,Movies,p2p,4
+M00370,945893012@gpay,Person 210,Transport,Ride Share,p2p,4
+M00371,941156225@okaxis,Person 211,Entertainment,Movies,p2p,2
+M00372,937115651@okhdfcbank,Person 212,Entertainment,Movies,p2p,2
+M00373,977025313@okhdfcbank,Person 213,Personal,Gifts,p2p,2
+M00374,937637682@paytm,Person 214,Entertainment,Movies,p2p,4
+M00375,959196323@axl,Person 215,Transport,Ride Share,p2p,3
+M00376,954301276@okicici,Person 216,Transport,Ride Share,p2p,4
+M00377,925448177@okhdfcbank,Person 217,Food,Restaurant,p2p,3
+M00378,987269150@gpay,Person 218,Transport,Ride Share,p2p,3
+M00379,944654004@ibl,Person 219,Entertainment,Movies,p2p,2
+M00380,924828951@ibl,Person 220,Financial,Loan Payment,p2p,4
+M00381,954125994@paytm,Person 221,Entertainment,Movies,p2p,2
+M00382,941836832@okaxis,Person 222,Food,Restaurant,p2p,3
+M00383,953754714@oksbi,Person 223,Food,Restaurant,p2p,4
+M00384,925749263@okaxis,Person 224,Food,Restaurant,p2p,3
+M00385,944267718@axl,Person 225,Personal,Gifts,p2p,4
+M00386,915792278@okaxis,Person 226,Food,Restaurant,p2p,2
+M00387,946165845@ybl,Person 227,Personal,Gifts,p2p,3
+M00388,969087519@okaxis,Person 228,Financial,Loan Payment,p2p,3
+M00389,991371588@okicici,Person 229,Transport,Ride Share,p2p,3
+M00390,912933640@gpay,Person 230,Transport,Ride Share,p2p,2
+M00391,997340583@ybl,Person 231,Personal,Gifts,p2p,2
+M00392,994785117@okaxis,Person 232,Financial,Loan Payment,p2p,2
+M00393,909340923@gpay,Person 233,Travel,Vacation,p2p,2
+M00394,961469803@oksbi,Person 234,Travel,Vacation,p2p,3
+M00395,978558038@ybl,Person 235,Food,Restaurant,p2p,3
+M00396,940078395@gpay,Person 236,Entertainment,Movies,p2p,3
+M00397,997146261@paytm,Person 237,Personal,Gifts,p2p,3
+M00398,915344369@gpay,Person 238,Travel,Vacation,p2p,3
+M00399,984011493@ibl,Person 239,Personal,Gifts,p2p,2
+M00400,994914268@ybl,Person 240,Transport,Ride Share,p2p,3
+M00401,960157332@okicici,Person 241,Food,Restaurant,p2p,2
+M00402,992045708@okaxis,Person 242,Financial,Loan Payment,p2p,2
+M00403,941840003@okhdfcbank,Person 243,Personal,Gifts,p2p,3
+M00404,947413267@axl,Person 244,Personal,Gifts,p2p,2
+M00405,922559286@ibl,Person 245,Travel,Vacation,p2p,2
+M00406,957245792@ibl,Person 246,Financial,Loan Payment,p2p,3
+M00407,956577189@axl,Person 247,Food,Restaurant,p2p,3
+M00408,970200217@gpay,Person 248,Travel,Vacation,p2p,3
+M00409,964794847@okaxis,Person 249,Travel,Vacation,p2p,3
+M00410,965243304@phonepe,Person 250,Financial,Loan Payment,p2p,3
+M00411,931621414@ibl,Person 251,Entertainment,Movies,p2p,2
+M00412,978743221@ybl,Person 252,Financial,Loan Payment,p2p,3
+M00413,954914437@paytm,Person 253,Financial,Loan Payment,p2p,2
+M00414,943141819@okhdfcbank,Person 254,Food,Restaurant,p2p,3
+M00415,962601247@paytm,Person 255,Entertainment,Movies,p2p,3
+M00416,936065733@okhdfcbank,Person 256,Food,Restaurant,p2p,4
+M00417,951273923@axl,Person 257,Food,Restaurant,p2p,4
+M00418,973670568@okicici,Person 258,Personal,Gifts,p2p,3
+M00419,988640287@phonepe,Person 259,Personal,Gifts,p2p,2
+M00420,992105718@ibl,Person 260,Travel,Vacation,p2p,4
+M00421,950363291@okaxis,Person 261,Travel,Vacation,p2p,4
+M00422,952027510@okhdfcbank,Person 262,Personal,Gifts,p2p,2
+M00423,979987040@okaxis,Person 263,Entertainment,Movies,p2p,2
+M00424,931445068@gpay,Person 264,Transport,Ride Share,p2p,3
+M00425,983738235@okhdfcbank,Person 265,Personal,Gifts,p2p,3
+M00426,949414164@ibl,Person 266,Entertainment,Movies,p2p,2
+M00427,911585672@okhdfcbank,Person 267,Transport,Ride Share,p2p,2
+M00428,907205914@paytm,Person 268,Travel,Vacation,p2p,4
+M00429,984199320@okhdfcbank,Person 269,Financial,Loan Payment,p2p,4
+M00430,905556791@okicici,Person 270,Transport,Ride Share,p2p,2
+M00431,928061143@okicici,Person 271,Entertainment,Movies,p2p,3
+M00432,933413003@ybl,Person 272,Personal,Gifts,p2p,3
+M00433,917299444@okaxis,Person 273,Food,Restaurant,p2p,4
+M00434,931389336@ibl,Person 274,Financial,Loan Payment,p2p,2
+M00435,974269255@gpay,Person 275,Entertainment,Movies,p2p,4
+M00436,901468284@gpay,Person 276,Personal,Gifts,p2p,3
+M00437,982717341@okaxis,Person 277,Transport,Ride Share,p2p,4
+M00438,985654801@phonepe,Person 278,Transport,Ride Share,p2p,3
+M00439,937226156@axl,Person 279,Entertainment,Movies,p2p,4
+M00440,915361289@gpay,Person 280,Financial,Loan Payment,p2p,2
+M00441,960084040@paytm,Person 281,Travel,Vacation,p2p,4
+M00442,911967255@ybl,Person 282,Financial,Loan Payment,p2p,3
+M00443,936491935@oksbi,Person 283,Travel,Vacation,p2p,3
+M00444,995842917@okaxis,Person 284,Financial,Loan Payment,p2p,2
+M00445,999546446@paytm,Person 285,Personal,Gifts,p2p,3
+M00446,977210488@ibl,Person 286,Food,Restaurant,p2p,3
+M00447,931096150@ybl,Person 287,Financial,Loan Payment,p2p,4
+M00448,968766504@okaxis,Person 288,Transport,Ride Share,p2p,2
+M00449,970540635@ybl,Person 289,Financial,Loan Payment,p2p,4
+M00450,938784169@gpay,Person 290,Food,Restaurant,p2p,4
+M00451,964088862@gpay,Person 291,Financial,Loan Payment,p2p,3
+M00452,901072764@okicici,Person 292,Entertainment,Movies,p2p,4
+M00453,920905765@phonepe,Person 293,Financial,Loan Payment,p2p,4
+M00454,952508829@gpay,Person 294,Transport,Ride Share,p2p,3
+M00455,916375130@gpay,Person 295,Personal,Gifts,p2p,4
+M00456,916590686@phonepe,Person 296,Entertainment,Movies,p2p,3
+M00457,983630428@oksbi,Person 297,Entertainment,Movies,p2p,4
+M00458,998913299@paytm,Person 298,Transport,Ride Share,p2p,4
+M00459,955596942@oksbi,Person 299,Food,Restaurant,p2p,2
+M00460,983906972@gpay,Person 300,Travel,Vacation,p2p,4
+M00461,999032165@phonepe,Person 301,Entertainment,Movies,p2p,3
+M00462,914159588@ybl,Person 302,Financial,Loan Payment,p2p,3
+M00463,944824560@paytm,Person 303,Travel,Vacation,p2p,4
+M00464,939257271@okaxis,Person 304,Entertainment,Movies,p2p,2
+M00465,908004928@paytm,Person 305,Entertainment,Movies,p2p,4
+M00466,975533016@axl,Person 306,Travel,Vacation,p2p,2
+M00467,943377902@axl,Person 307,Personal,Gifts,p2p,3
+M00468,946932692@phonepe,Person 308,Travel,Vacation,p2p,4
+M00469,915067297@okhdfcbank,Person 309,Personal,Gifts,p2p,2
+M00470,918092665@oksbi,Person 310,Financial,Loan Payment,p2p,2
+M00471,990710361@gpay,Person 311,Financial,Loan Payment,p2p,4
+M00472,904464908@gpay,Person 312,Transport,Ride Share,p2p,3
+M00473,923285228@okhdfcbank,Person 313,Personal,Gifts,p2p,2
+M00474,929205932@axl,Person 314,Entertainment,Movies,p2p,2
+M00475,949019753@okaxis,Person 315,Food,Restaurant,p2p,4
+M00476,958644516@gpay,Person 316,Travel,Vacation,p2p,4
+M00477,949328997@ybl,Person 317,Personal,Gifts,p2p,2
+M00478,908411533@ibl,Person 318,Transport,Ride Share,p2p,2
+M00479,924366745@okicici,Person 319,Food,Restaurant,p2p,4
+M00480,984358837@axl,Person 320,Entertainment,Movies,p2p,4
+M00481,963758869@axl,Person 321,Personal,Gifts,p2p,3
+M00482,964914904@paytm,Person 322,Travel,Vacation,p2p,3
+M00483,967020324@paytm,Person 323,Food,Restaurant,p2p,4
+M00484,976290301@paytm,Person 324,Travel,Vacation,p2p,3
+M00485,905810848@okicici,Person 325,Transport,Ride Share,p2p,4
+M00486,936660838@okaxis,Person 326,Travel,Vacation,p2p,4
+M00487,953952742@okaxis,Person 327,Financial,Loan Payment,p2p,4
+M00488,933845647@gpay,Person 328,Travel,Vacation,p2p,4
+M00489,984447886@okhdfcbank,Person 329,Travel,Vacation,p2p,2
+M00490,948257250@axl,Person 330,Travel,Vacation,p2p,3
+M00491,976862758@phonepe,Person 331,Food,Restaurant,p2p,4
+M00492,985201550@ibl,Person 332,Food,Restaurant,p2p,3
+M00493,950479147@okicici,Person 333,Financial,Loan Payment,p2p,3
+M00494,990955223@okaxis,Person 334,Personal,Gifts,p2p,2
+M00495,958712393@oksbi,Person 335,Travel,Vacation,p2p,2
+M00496,985027429@okaxis,Person 336,Financial,Loan Payment,p2p,3
+M00497,934059079@okaxis,Person 337,Personal,Gifts,p2p,3
+M00498,949881695@okaxis,Person 338,Transport,Ride Share,p2p,4
+M00499,953141103@ibl,Person 339,Financial,Loan Payment,p2p,3
+M00500,910497971@gpay,Person 340,Transport,Ride Share,p2p,2
+M00501,939855250@gpay,Person 341,Food,Restaurant,p2p,4
+M00502,991733766@gpay,Person 342,Financial,Loan Payment,p2p,3
+M00503,963083223@oksbi,Person 343,Entertainment,Movies,p2p,3
+M00504,917750658@axl,Person 344,Financial,Loan Payment,p2p,2
+M00505,933885563@gpay,Person 345,Travel,Vacation,p2p,2
+M00506,919160300@okhdfcbank,Person 346,Entertainment,Movies,p2p,2
+M00507,902482313@okhdfcbank,Person 347,Transport,Ride Share,p2p,3
+M00508,992746044@phonepe,Person 348,Financial,Loan Payment,p2p,4
+M00509,944820732@phonepe,Person 349,Food,Restaurant,p2p,3
+M00510,930753506@oksbi,Person 350,Personal,Gifts,p2p,2
+M00511,959847718@gpay,Person 351,Transport,Ride Share,p2p,3
+M00512,900731445@phonepe,Person 352,Transport,Ride Share,p2p,3
+M00513,927802210@okicici,Person 353,Travel,Vacation,p2p,2
+M00514,970303345@ybl,Person 354,Travel,Vacation,p2p,3
+M00515,963376976@axl,Person 355,Food,Restaurant,p2p,4
+M00516,998180593@oksbi,Person 356,Financial,Loan Payment,p2p,4
+M00517,962035770@gpay,Person 357,Personal,Gifts,p2p,4
+M00518,947750586@axl,Person 358,Personal,Gifts,p2p,4
+M00519,976143255@ybl,Person 359,Travel,Vacation,p2p,3
+M00520,990332786@okicici,Person 360,Transport,Ride Share,p2p,3
+M00521,972069593@okicici,Person 361,Travel,Vacation,p2p,2
+M00522,996321121@gpay,Person 362,Personal,Gifts,p2p,3
+M00523,978200516@oksbi,Person 363,Entertainment,Movies,p2p,3
+M00524,986680142@phonepe,Person 364,Financial,Loan Payment,p2p,2
+M00525,950711648@paytm,Person 365,Transport,Ride Share,p2p,4
+M00526,980921910@axl,Person 366,Entertainment,Movies,p2p,3
+M00527,964967320@oksbi,Person 367,Travel,Vacation,p2p,3
+M00528,996152293@gpay,Person 368,Transport,Ride Share,p2p,3
+M00529,941684393@ybl,Person 369,Financial,Loan Payment,p2p,4
+M00530,910725303@paytm,Person 370,Financial,Loan Payment,p2p,4
+M00531,915401304@okaxis,Person 371,Food,Restaurant,p2p,2
+M00532,982147006@paytm,Person 372,Food,Restaurant,p2p,4
+M00533,997035423@paytm,Person 373,Travel,Vacation,p2p,4
+M00534,963700848@paytm,Person 374,Transport,Ride Share,p2p,3
+M00535,900471255@okicici,Person 375,Travel,Vacation,p2p,2
+M00536,929777723@okaxis,Person 376,Transport,Ride Share,p2p,2
+M00537,950817964@ybl,Person 377,Personal,Gifts,p2p,4
+M00538,996325474@ybl,Person 378,Entertainment,Movies,p2p,3
+M00539,987500512@oksbi,Person 379,Entertainment,Movies,p2p,4
+M00540,985982846@phonepe,Person 380,Entertainment,Movies,p2p,3
+M00541,932526038@okhdfcbank,Person 381,Food,Restaurant,p2p,4
+M00542,924191156@phonepe,Person 382,Financial,Loan Payment,p2p,3
+M00543,907403049@okicici,Person 383,Financial,Loan Payment,p2p,4
+M00544,964983717@okicici,Person 384,Food,Restaurant,p2p,2
+M00545,922192808@ibl,Person 385,Personal,Gifts,p2p,3
+M00546,954041215@ibl,Person 386,Travel,Vacation,p2p,4
+M00547,926609744@okhdfcbank,Person 387,Transport,Ride Share,p2p,4
+M00548,944447364@ibl,Person 388,Travel,Vacation,p2p,4
+M00549,923838105@okhdfcbank,Person 389,Food,Restaurant,p2p,2
+M00550,905505368@okaxis,Person 390,Travel,Vacation,p2p,3
+M00551,995315302@okaxis,Person 391,Travel,Vacation,p2p,2
+M00552,936897809@ybl,Person 392,Transport,Ride Share,p2p,2
+M00553,993156456@okaxis,Person 393,Travel,Vacation,p2p,4
+M00554,976269159@axl,Person 394,Transport,Ride Share,p2p,4
+M00555,965702657@paytm,Person 395,Food,Restaurant,p2p,4
+M00556,900812477@oksbi,Person 396,Travel,Vacation,p2p,4
+M00557,973986490@okaxis,Person 397,Financial,Loan Payment,p2p,4
+M00558,939343658@phonepe,Person 398,Transport,Ride Share,p2p,4
+M00559,938181829@okaxis,Person 399,Transport,Ride Share,p2p,2
+M00560,990781741@okaxis,Person 400,Travel,Vacation,p2p,2
+M00561,910190012@phonepe,Person 401,Food,Restaurant,p2p,3
+M00562,923365324@paytm,Person 402,Travel,Vacation,p2p,4
+M00563,944375026@phonepe,Person 403,Food,Restaurant,p2p,2
+M00564,995171813@oksbi,Person 404,Financial,Loan Payment,p2p,3
+M00565,926297732@okaxis,Person 405,Financial,Loan Payment,p2p,4
+M00566,953061048@okaxis,Person 406,Transport,Ride Share,p2p,2
+M00567,975964735@phonepe,Person 407,Personal,Gifts,p2p,3
+M00568,969981740@ybl,Person 408,Entertainment,Movies,p2p,4
+M00569,961061280@ybl,Person 409,Financial,Loan Payment,p2p,4
+M00570,925465018@gpay,Person 410,Financial,Loan Payment,p2p,2
+M00571,941500162@okhdfcbank,Person 411,Entertainment,Movies,p2p,4
+M00572,952419296@oksbi,Person 412,Financial,Loan Payment,p2p,3
+M00573,977961056@okhdfcbank,Person 413,Food,Restaurant,p2p,4
+M00574,990253335@okaxis,Person 414,Financial,Loan Payment,p2p,2
+M00575,970964025@okicici,Person 415,Transport,Ride Share,p2p,3
+M00576,944897184@paytm,Person 416,Transport,Ride Share,p2p,3
+M00577,911455329@ybl,Person 417,Transport,Ride Share,p2p,2
+M00578,954966519@gpay,Person 418,Entertainment,Movies,p2p,4
+M00579,986634157@ibl,Person 419,Personal,Gifts,p2p,2
+M00580,967932272@okicici,Person 420,Entertainment,Movies,p2p,2
+M00581,967501306@okaxis,Person 421,Personal,Gifts,p2p,3
+M00582,944984827@phonepe,Person 422,Entertainment,Movies,p2p,4
+M00583,942488839@okhdfcbank,Person 423,Food,Restaurant,p2p,4
+M00584,953358070@axl,Person 424,Food,Restaurant,p2p,4
+M00585,963824080@axl,Person 425,Entertainment,Movies,p2p,2
+M00586,977528746@okaxis,Person 426,Financial,Loan Payment,p2p,3
+M00587,953416844@okaxis,Person 427,Food,Restaurant,p2p,2
+M00588,911934317@okaxis,Person 428,Travel,Vacation,p2p,3
+M00589,918669092@oksbi,Person 429,Transport,Ride Share,p2p,4
+M00590,985567364@gpay,Person 430,Personal,Gifts,p2p,4
+M00591,973469923@okicici,Person 431,Personal,Gifts,p2p,3
+M00592,906029047@phonepe,Person 432,Food,Restaurant,p2p,3
+M00593,949580152@oksbi,Person 433,Financial,Loan Payment,p2p,4
+M00594,921949116@phonepe,Person 434,Personal,Gifts,p2p,3
+M00595,934406648@okaxis,Person 435,Personal,Gifts,p2p,2
+M00596,910301796@paytm,Person 436,Financial,Loan Payment,p2p,3
+M00597,908242128@oksbi,Person 437,Travel,Vacation,p2p,2
+M00598,935086835@okaxis,Person 438,Transport,Ride Share,p2p,2
+M00599,955480949@phonepe,Person 439,Financial,Loan Payment,p2p,2
+M00600,945327991@oksbi,Person 440,Transport,Ride Share,p2p,4
+M00601,963454025@okhdfcbank,Person 441,Personal,Gifts,p2p,4
+M00602,934329245@ybl,Person 442,Travel,Vacation,p2p,3
+M00603,942038176@axl,Person 443,Financial,Loan Payment,p2p,4
+M00604,995920926@ibl,Person 444,Entertainment,Movies,p2p,4
+M00605,975196311@paytm,Person 445,Food,Restaurant,p2p,3
+M00606,954085663@gpay,Person 446,Transport,Ride Share,p2p,4
+M00607,928454087@okaxis,Person 447,Transport,Ride Share,p2p,3
+M00608,989699678@phonepe,Person 448,Transport,Ride Share,p2p,3
+M00609,923509711@okicici,Person 449,Personal,Gifts,p2p,3
+M00610,932534272@ybl,Person 450,Personal,Gifts,p2p,4
+M00611,990906480@gpay,Person 451,Entertainment,Movies,p2p,2
+M00612,952954204@paytm,Person 452,Personal,Gifts,p2p,4
+M00613,974231794@axl,Person 453,Food,Restaurant,p2p,2
+M00614,959074478@phonepe,Person 454,Food,Restaurant,p2p,3
+M00615,965343920@oksbi,Person 455,Travel,Vacation,p2p,2
+M00616,929938328@axl,Person 456,Transport,Ride Share,p2p,4
+M00617,924137205@ibl,Person 457,Travel,Vacation,p2p,2
+M00618,932249234@okicici,Person 458,Transport,Ride Share,p2p,2
+M00619,915544156@paytm,Person 459,Travel,Vacation,p2p,3
+M00620,987431435@ibl,Person 460,Travel,Vacation,p2p,2
+M00621,928324693@okaxis,Person 461,Travel,Vacation,p2p,2
+M00622,956148938@oksbi,Person 462,Personal,Gifts,p2p,2
+M00623,979197441@gpay,Person 463,Food,Restaurant,p2p,3
+M00624,978382410@okhdfcbank,Person 464,Travel,Vacation,p2p,3
+M00625,943838625@paytm,Person 465,Entertainment,Movies,p2p,4
+M00626,947625730@oksbi,Person 466,Transport,Ride Share,p2p,4
+M00627,999470173@oksbi,Person 467,Financial,Loan Payment,p2p,3
+M00628,925566255@phonepe,Person 468,Personal,Gifts,p2p,4
+M00629,967159221@okhdfcbank,Person 469,Entertainment,Movies,p2p,4
+M00630,926700826@gpay,Person 470,Personal,Gifts,p2p,4
+M00631,947027582@okhdfcbank,Person 471,Personal,Gifts,p2p,2
+M00632,917119660@ibl,Person 472,Transport,Ride Share,p2p,3
+M00633,931944958@ybl,Person 473,Personal,Gifts,p2p,2
+M00634,942714629@okhdfcbank,Person 474,Entertainment,Movies,p2p,3
+M00635,931894916@ibl,Person 475,Food,Restaurant,p2p,4
+M00636,977954738@paytm,Person 476,Food,Restaurant,p2p,3
+M00637,993465369@okhdfcbank,Person 477,Financial,Loan Payment,p2p,3
+M00638,913966852@okhdfcbank,Person 478,Financial,Loan Payment,p2p,2
+M00639,993802355@oksbi,Person 479,Food,Restaurant,p2p,4
+M00640,973925024@ibl,Person 480,Food,Restaurant,p2p,2
+M00641,929365049@okaxis,Person 481,Personal,Gifts,p2p,2
+M00642,905124854@okicici,Person 482,Food,Restaurant,p2p,2
+M00643,957214174@okaxis,Person 483,Financial,Loan Payment,p2p,2
+M00644,998460109@paytm,Person 484,Food,Restaurant,p2p,3
+M00645,926384553@ybl,Person 485,Transport,Ride Share,p2p,3
+M00646,979015533@ybl,Person 486,Food,Restaurant,p2p,2
+M00647,904751366@okhdfcbank,Person 487,Entertainment,Movies,p2p,2
+M00648,911160036@oksbi,Person 488,Financial,Loan Payment,p2p,3
+M00649,938450437@okicici,Person 489,Personal,Gifts,p2p,4
+M00650,989779218@ybl,Person 490,Entertainment,Movies,p2p,4
+M00651,944927771@phonepe,Person 491,Food,Restaurant,p2p,2
+M00652,997714187@paytm,Person 492,Financial,Loan Payment,p2p,2
+M00653,949051209@paytm,Person 493,Transport,Ride Share,p2p,3
+M00654,923055032@gpay,Person 494,Travel,Vacation,p2p,3
+M00655,915148456@axl,Person 495,Entertainment,Movies,p2p,2
+M00656,928999293@paytm,Person 496,Financial,Loan Payment,p2p,2
+M00657,941477890@axl,Person 497,Travel,Vacation,p2p,4
+M00658,916256924@ibl,Person 498,Food,Restaurant,p2p,2
+M00659,911109411@axl,Person 499,Personal,Gifts,p2p,3
+M00660,927483816@gpay,Person 500,Entertainment,Movies,p2p,3

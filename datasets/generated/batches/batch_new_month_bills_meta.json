@@ -1,0 +1,23 @@
+{
+  "name": "new_month_bills",
+  "description": "Monthly bills and EMIs",
+  "transaction_count": 200,
+  "date_range": {
+    "start": "2023-01-02T10:27:29",
+    "end": "2025-11-16T22:24:21"
+  },
+  "category_distribution": {
+    "Financial": 74,
+    "Utilities": 75,
+    "Housing": 51
+  },
+  "total_amount": 1266138.0,
+  "avg_amount": 6330.69,
+  "filters": {
+    "categories": [
+      "Utilities",
+      "Financial",
+      "Housing"
+    ]
+  }
+}

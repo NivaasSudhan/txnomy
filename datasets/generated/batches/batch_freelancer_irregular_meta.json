@@ -1,0 +1,25 @@
+{
+  "name": "freelancer_irregular",
+  "description": "Freelancer with irregular income",
+  "transaction_count": 400,
+  "date_range": {
+    "start": "2023-01-04T15:09:52",
+    "end": "2025-12-30T16:09:16"
+  },
+  "category_distribution": {
+    "Food": 124,
+    "Shopping": 104,
+    "Income": 101,
+    "Utilities": 71
+  },
+  "total_amount": 1809203.8,
+  "avg_amount": 4523.0095,
+  "filters": {
+    "categories": [
+      "Income",
+      "Food",
+      "Utilities",
+      "Shopping"
+    ]
+  }
+}

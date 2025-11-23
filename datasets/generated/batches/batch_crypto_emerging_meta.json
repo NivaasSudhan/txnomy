@@ -1,0 +1,19 @@
+{
+  "name": "crypto_emerging",
+  "description": "Cryptocurrency and emerging tech",
+  "transaction_count": 150,
+  "date_range": {
+    "start": "2023-01-25T15:26:23",
+    "end": "2025-12-17T15:55:31"
+  },
+  "category_distribution": {
+    "Emerging": 150
+  },
+  "total_amount": 544252.89,
+  "avg_amount": 3628.3526,
+  "filters": {
+    "categories": [
+      "Emerging"
+    ]
+  }
+}

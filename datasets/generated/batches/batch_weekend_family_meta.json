@@ -1,0 +1,24 @@
+{
+  "name": "weekend_family",
+  "description": "Weekend family activities",
+  "transaction_count": 250,
+  "date_range": {
+    "start": "2023-01-01T18:34:11",
+    "end": "2025-12-21T10:25:56"
+  },
+  "category_distribution": {
+    "Food": 132,
+    "Shopping": 83,
+    "Entertainment": 35
+  },
+  "total_amount": 186308.49,
+  "avg_amount": 745.2339599999999,
+  "filters": {
+    "categories": [
+      "Shopping",
+      "Entertainment",
+      "Food"
+    ],
+    "weekend": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "refunds_returns",
+  "description": "Refunds and chargebacks",
+  "transaction_count": 100,
+  "date_range": {
+    "start": "2023-01-17T12:08:26",
+    "end": "2025-12-27T19:45:59"
+  },
+  "category_distribution": {
+    "Income": 100
+  },
+  "total_amount": 382185.06,
+  "avg_amount": 3821.8505999999998,
+  "filters": {
+    "categories": [
+      "Income"
+    ],
+    "subcategory": "Refunds"
+  }
+}

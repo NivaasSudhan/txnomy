@@ -1,0 +1,23 @@
+{
+  "name": "high_value_txns",
+  "description": "High-value transactions",
+  "transaction_count": 150,
+  "date_range": {
+    "start": "2023-02-07T20:20:27",
+    "end": "2025-12-18T06:44:53"
+  },
+  "category_distribution": {
+    "Financial": 14,
+    "Income": 69,
+    "Housing": 57,
+    "Education": 3,
+    "Shopping": 3,
+    "Health": 2,
+    "Emerging": 2
+  },
+  "total_amount": 3418873.08,
+  "avg_amount": 22792.4872,
+  "filters": {
+    "min_amount": 10000
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "retiree_fixed",
+  "description": "Retiree with fixed expenses",
+  "transaction_count": 250,
+  "date_range": {
+    "start": "2023-01-02T17:15:53",
+    "end": "2025-12-28T10:41:38"
+  },
+  "category_distribution": {
+    "Utilities": 54,
+    "Food": 100,
+    "Financial": 49,
+    "Health": 47
+  },
+  "total_amount": 397944.31,
+  "avg_amount": 1591.77724,
+  "filters": {
+    "categories": [
+      "Utilities",
+      "Financial",
+      "Health",
+      "Food"
+    ]
+  }
+}

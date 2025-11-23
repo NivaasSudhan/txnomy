@@ -1,0 +1,15 @@
+{
+  "total_transactions": 4825,
+  "total_merchants": 660,
+  "total_users": 500,
+  "total_feedbacks": 811,
+  "feedback_rate": 0.16808290155440414,
+  "merchant_types": {
+    "national_brands": 10,
+    "recurring_personal": 50,
+    "local_shops": 100,
+    "p2p": 500
+  },
+  "avg_txns_per_merchant": 7.3106060606060606,
+  "clusters_with_multiple_txns": 660
+}

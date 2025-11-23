@@ -1,0 +1,170 @@
+{
+  "version": "2.0",
+  "description": "Custom TXNomy Taxonomy - Testing custom category names",
+  "metadata": {
+    "category_mapping": {
+      "Bills": "Utilities",
+      "Subscriptions": "Entertainment",
+      "Dining": "Food",
+      "Mobility": "Transport",
+      "Retail": "Shopping",
+      "Banking": "Financial",
+      "Earnings": "Income",
+      "Wellness": "Health",
+      "Learning": "Education",
+      "Beauty": "Personal Care",
+      "Social": "Personal",
+      "Trips": "Travel",
+      "Residence": "Housing"
+    },
+    "rule_generation": {
+      "enabled": true,
+      "default_confidence": 0.85,
+      "merchant_confidence": 0.95
+    }
+  },
+  "categories": [
+    {
+      "name": "Residence",
+      "description": "Rent, maintenance, home loans, property tax",
+      "subcategories": ["Rent", "Maintenance", "Home Loan EMI", "Property Tax"],
+      "examples": ["Monthly rent to landlord", "Society maintenance", "HDFC Home Loan", "Property tax payment", "Housing society fees"],
+      "transaction_examples": [
+        "Paid house rent Rs 25000 to landlord via UPI",
+        "Rent for 2BHK flat Rs 18000 to owner",
+        "Society maintenance Rs 3500 paid to housing society",
+        "Home loan EMI Rs 29863.81 to HDFC Home Loan",
+        "Rent payment Rs 13280.67 to 381129@oksbi",
+        "PG rent Rs 8000 paid to hostel owner",
+        "Property tax payment Rs 12199.98 to BBMP",
+        "Money sent to 730469@ibl for rent"
+      ],
+      "keywords": ["rent", "kiraya", "maintenance", "home loan", "emi", "society", "property tax", "housing", "landlord", "hostel", "pg"]
+    },
+    {
+      "name": "Bills",
+      "description": "Electricity, water, internet, DTH, mobile recharge, gas",
+      "subcategories": ["Electricity", "Water", "Internet", "DTH", "Mobile", "Gas"],
+      "examples": ["BESCOM", "BWSSB", "ACT Fibernet", "Airtel", "Jio", "Vodafone Idea", "Tata Sky", "Dish TV", "Indane Gas", "HP Gas"],
+      "transaction_examples": ["UPI Dr to 184759@jio, Rs 193.45", "Paid Rs 269.27 to 184759@jio", "UPI Dr to 177350@airtelpaymentsbank, Rs 202.81", "Payment Rs 656.35 to 184759@jio", "Debited Rs 275.61 to 177350@airtelpaymentsbank"],
+      "keywords": ["electricity", "bijli", "bescom", "mseb", "tneb", "water", "paani", "broadband", "internet", "wifi", "airtel", "jio", "vodafone", "mobile", "recharge", "dth", "dish", "tata sky", "gas", "cylinder", "prepaid", "postpaid", "bill", "utility", "utilities", "bwssb", "act", "fibernet"]
+    },
+    {
+      "name": "Dining",
+      "description": "Restaurants, food delivery, groceries, cafes, mess",
+      "subcategories": ["Restaurant", "Delivery", "Groceries", "Cafe", "Mess", "Bakery"],
+      "examples": ["Swiggy", "Zomato", "DMart", "Reliance Fresh", "Big Bazaar", "More Megastore", "Chai Point", "Cafe Coffee Day", "Haldirams", "MTR Foods", "Local Kirana", "Blinkit", "Zepto"],
+      "transaction_examples": ["UPI Dr to 180325@ybl, Rs 124.46", "Paid Rs 159.07 to 310545@okaxis", "Payment Rs 109.62 to 522590@axl", "UPI Dr to 762176@okicici, Rs 21950.32", "Money sent to 727093@okicici for groceries", "Debited Rs 18.78 to 180325@ybl"],
+      "keywords": ["swiggy", "zomato", "restaurant", "food", "delivery", "dmart", "reliance fresh", "grocery", "kirana", "vegetables", "sabzi", "cafe", "coffee", "tea", "chai", "mess", "canteen", "bakery", "blinkit", "zepto", "dunzo", "milk", "doodh", "eatery", "dine", "dining", "meal", "snack", "tiffin", "dabba", "canteen", "cafeteria", "hungry", "order", "eat"]
+    },
+    {
+      "name": "Mobility",
+      "description": "Fuel, ride sharing, metro, auto, cab, parking, tolls",
+      "subcategories": ["Fuel", "Ride Share", "Metro", "Auto", "Cab", "Parking", "Tolls"],
+      "examples": ["Indian Oil", "Bharat Petroleum", "HP Petrol", "Uber", "Ola", "Rapido", "Delhi Metro", "Namma Metro", "Mumbai Metro", "FASTag", "Park+"],
+      "transaction_examples": ["Debited Rs 119.01 to 917119660@ibl", "Txn to 934751@gpay of Rs 109.12", "Debited Rs 88.68 to 902508@ybl", "Payment Rs 131.82 to 840484@okhdfcbank", "Money sent to 803409@paytm for ride", "Txn to 998913299@paytm of Rs 29.86"],
+      "keywords": ["petrol", "diesel", "fuel", "indian oil", "bharat petroleum", "hp", "shell", "uber", "ola", "rapido", "auto", "cab", "taxi", "metro", "bmtc", "best", "dtc", "parking", "toll", "fastag", "ride", "driver", "commute", "travel", "journey", "fare", "transport", "vehicle", "bike", "scooter", "rickshaw"]
+    },
+    {
+      "name": "Retail",
+      "description": "Online and offline retail, clothing, electronics, home goods",
+      "subcategories": ["Online Shopping", "Clothing", "Electronics", "Home & Garden", "Accessories"],
+      "examples": ["Amazon India", "Flipkart", "Myntra", "Ajio", "Nykaa", "Snapdeal", "Meesho", "Croma", "Vijay Sales", "Lifestyle", "Westside", "Pantaloons", "Decathlon"],
+      "transaction_examples": ["Payment Rs 463.08 to 855772@phonepe", "UPI Dr to 807457@axl, Rs 177.39", "Payment Rs 668.30 to 855772@phonepe", "Money sent to 807457@axl for shopping", "Payment Rs 1229.99 to 855772@phonepe", "Txn to 855772@phonepe of Rs 348.70"],
+      "keywords": ["amazon", "flipkart", "myntra", "shopping", "online", "clothes", "fashion", "electronics", "mobile", "laptop", "croma", "vijay sales", "lifestyle", "westside", "pantaloons", "mall", "purchase", "buy", "shop", "store", "retail", "merchandise", "product", "items", "goods"]
+    },
+    {
+      "name": "Banking",
+      "description": "EMI, insurance, investments, bank fees, mutual funds, trading, cryptocurrency",
+      "subcategories": ["EMI", "Insurance", "Investments", "Bank Fees", "Mutual Funds", "Trading", "Loan Payment", "Cryptocurrency"],
+      "examples": ["Bajaj Finserv EMI", "LIC Premium", "HDFC Life", "ICICI Prudential", "Zerodha", "Groww", "Upstox", "Paytm Money", "ET Money", "Bank charges", "Axis Bank fee", "WazirX", "CoinDCX", "CoinSwitch", "ZebPay", "Binance"],
+      "transaction_examples": ["Payment Rs 3033.12 to 990710361@gpay. TXN 294895085301", "Paid Rs 2380.05 to 957214174@okaxis. UTR 111522021063.", "Payment Rs 2253.18 to 953141103@ibl. TXN 504088611115", "Payment Rs 5000.00 to 123456@okhdfcbank for EMI", "Payment Rs 2500.00 to 789012@okicici for insurance", "UPI txn for wazirx to MEHTA'S STORE of Rs 1941.55", "Rs 2462.56 sent to Maninagar Store for cryptocurrency"],
+      "keywords": ["emi", "loan", "insurance", "premium", "lic", "mutual fund", "sip", "trading", "zerodha", "groww", "upstox", "bank fee", "charges", "investment", "demat", "bajaj finserv", "hdfc life", "icici prudential", "installment", "crypto", "cryptocurrency", "bitcoin", "ethereum", "wazirx", "coindcx", "coinswitch", "zebpay", "binance", "nft", "web3", "metaverse"]
+    },
+    {
+      "name": "Earnings",
+      "description": "Salary, refunds, UPI transfers received, investment returns",
+      "subcategories": ["Salary", "Refunds", "UPI In", "Investment Returns", "Freelance"],
+      "examples": ["Salary credit", "Refund from Flipkart", "Money received via UPI", "Dividend credit", "Interest earned", "Freelance payment"],
+      "keywords": ["salary", "credit", "received", "refund", "reversal", "dividend", "interest", "income", "payment received", "credited", "money received", "received via", "upi in", "cr from"]
+    },
+    {
+      "name": "Wellness",
+      "description": "Hospitals, pharmacies, doctor consultations, health insurance, fitness",
+      "subcategories": ["Pharmacy", "Hospital", "Doctor", "Lab Tests", "Fitness", "Telemedicine"],
+      "examples": ["Apollo Pharmacy", "MedPlus", "Practo", "1mg", "PharmEasy", "Fortis Hospital", "Apollo Hospital", "Cult.fit", "HealthifyMe", "Thyrocare", "Dr Lal PathLabs"],
+      "transaction_examples": [
+        "Paid Rs 850 to Apollo Pharmacy for medicines",
+        "Pharmacy bill Rs 450 at MedPlus",
+        "Hospital payment Rs 15000 to Fortis Hospital",
+        "Lab test payment Rs 2200 to Dr Lal PathLabs",
+        "UPI Dr to 330368@phonepe, Rs 225.31 for clinic visit",
+        "Payment Rs 400.50 to 405049@paytm for doctor consultation",
+        "Txn to 870102@okhdfcbank of Rs 355.24 for medical store",
+        "Payment Rs 5000.00 to 123456@okhdfcbank for hospital"
+      ],
+      "keywords": ["pharmacy", "medical", "medicine", "medicals", "chemist", "doctor", "hospital", "apollo", "medplus", "practo", "1mg", "pharmeasy", "health", "fitness", "gym", "cultfit", "lab", "test", "clinic", "diagnostics"]
+    },
+    {
+      "name": "Subscriptions",
+      "description": "Movies, streaming services, gaming, events, concerts",
+      "subcategories": ["Streaming", "Movies", "Gaming", "Events", "Music"],
+      "examples": ["Netflix", "Amazon Prime", "Disney+ Hotstar", "Sony Liv", "Zee5", "BookMyShow", "PVR Cinemas", "INOX", "Spotify", "YouTube Premium", "Steam", "Google Play"],
+      "transaction_examples": ["Debited Rs 395.55 to 967159221@okhdfcbank", "Debited Rs 99.70 to 433717@okaxis", "Txn to 433717@okaxis of Rs 303.83", "Payment Rs 204.26 to 921913573@oksbi", "Money sent to 972774874@okaxis for movie", "Paid Rs 508.00 to 907020123@phonepe", "UPI txn for bookmyshow to Bandra Store of Rs 298.44"],
+      "keywords": ["netflix", "prime", "hotstar", "streaming", "ott", "movie", "cinema", "pvr", "inox", "bookmyshow", "book my show", "bms", "spotify", "music", "gaming", "steam", "youtube", "entertainment", "show", "concert", "event", "theater", "theatre", "tickets", "ticket", "booking"]
+    },
+    {
+      "name": "Learning",
+      "description": "Tuition fees, online courses, books, school fees, coaching",
+      "subcategories": ["Tuition", "Online Courses", "Books", "School Fees", "Coaching"],
+      "examples": ["Unacademy", "BYJU'S", "Coursera", "Udemy", "Khan Academy", "School fees", "Coaching classes", "Amazon Books", "College fees"],
+      "transaction_examples": [
+        "School fee payment Rs 25000 to Delhi Public School",
+        "College fees Rs 45000 paid to ABC College",
+        "Tuition fee Rs 3000 to coaching institute",
+        "Exam fee Rs 1500 paid to university",
+        "Online course payment Rs 999 to Udemy"
+      ],
+      "keywords": ["education", "tuition", "school", "college", "fees", "fee", "course", "learning", "unacademy", "byjus", "coaching", "classes", "books", "academy", "institute", "exam"]
+    },
+    {
+      "name": "Beauty",
+      "description": "Salon, spa, beauty products, grooming",
+      "subcategories": ["Salon", "Spa", "Beauty Products", "Grooming"],
+      "examples": ["Salon visit", "Lakme Salon", "Naturals", "Nykaa", "Purplle", "Spa treatment", "Barber shop"],
+      "transaction_examples": [
+        "Payment Rs 800 to Lakme Salon for haircut",
+        "Spa treatment Rs 2500 at wellness spa",
+        "Salon bill Rs 1200 to Naturals Salon",
+        "Beauty parlour payment Rs 600 to local parlour",
+        "Money sent to 213652@ybl. Rs 1301.64 for grooming"
+      ],
+      "keywords": ["salon", "saloon", "spa", "beauty", "parlour", "haircut", "grooming", "nykaa", "purplle", "cosmetics", "lakme salon", "naturals"]
+    },
+    {
+      "name": "Social",
+      "description": "Gifts, donations, personal transfers, P2P payments",
+      "subcategories": ["Gifts", "Donations", "Personal Transfers", "P2P"],
+      "examples": ["Personal transfer", "Gift payment", "Money sent to friend", "Donation"],
+      "transaction_examples": ["Txn to 996321121@gpay of Rs 87.96. Ref 287448532148.", "Payment Rs 399.34 to 925051317@oksbi. TXN 154279815690", "Money sent to 949328997@ybl. Rs 152.52. Ref 890343453628.", "Payment Rs 348.77 to 996049300@gpay. Ref 263088157639.", "Debited Rs 117.20 to 956148938@oksbi. Ref:655555767606", "UPI/money sent to friend SHARMA'S RESTAURANT Rs 897.55"],
+      "keywords": ["gift", "donation", "personal", "transfer", "p2p", "friend", "family", "sent to", "money sent", "charity", "contribution", "relative", "money sent to friend", "sent to friend"]
+    },
+    {
+      "name": "Trips",
+      "description": "Hotels, flights, vacation, travel bookings",
+      "subcategories": ["Hotels", "Flights", "Vacation", "Travel Bookings"],
+      "examples": ["Oyo", "MakeMyTrip", "Goibibo", "Booking.com", "Hotel booking", "Flight ticket"],
+      "transaction_examples": [
+        "Hotel booking Rs 2000.00 via Oyo",
+        "Flight ticket Rs 5000.00 booked on MakeMyTrip",
+        "Train ticket Rs 750.00 booked on IRCTC",
+        "Bus ticket Rs 1200.00 via redBus",
+        "Payment Rs 2000.00 to 123456@phonepe for hotel",
+        "Payment Rs 5000.00 to 789012@gpay for flight",
+        "UPI/booking.com Reddy's Store Rs 192.14"
+      ],
+      "keywords": ["travel", "hotel", "flight", "vacation", "booking", "trip", "oyo", "makemytrip", "goibibo", "irctc", "airline", "ticket", "journey", "tour", "accommodation", "bus ticket", "train ticket", "redbus", "booking.com", "booking dot com"]
+    }
+  ]
+}
+
